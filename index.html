@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QBO Authorization</title>
+  <script>
+    window.location.href = 'http://localhost:3636/callback' + window.location.search;
+  </script>
+</head>
+<body>
+  <p>Completing QBO authorization&hellip;</p>
+  <p>If you are not redirected automatically, <a id="link" href="#">click here</a>.</p>
+  <script>
+    document.getElementById('link').href = 'http://localhost:3636/callback' + window.location.search;
+  </script>
+</body>
+</html>
